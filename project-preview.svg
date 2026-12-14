@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Code project preview</title>
+  <rect width="640" height="400" fill="#f4f4f6"/>
+  <rect x="34" y="36" width="572" height="328" rx="16" fill="#fff" stroke="#e6e6e6" stroke-width="2"/>
+  <path d="M34 88h572" stroke="#e6e6e6" stroke-width="2"/>
+  <circle cx="62" cy="62" r="7" fill="#7a0f0f"/><circle cx="86" cy="62" r="7" fill="#c6a0a0"/><circle cx="110" cy="62" r="7" fill="#e6e6e6"/>
+  <text x="70" y="145" fill="#7a0f0f" font-family="monospace" font-size="21">def build_ideas():</text>
+  <text x="100" y="191" fill="#555" font-family="monospace" font-size="19">learn()</text>
+  <text x="100" y="231" fill="#555" font-family="monospace" font-size="19">practice()</text>
+  <text x="100" y="271" fill="#555" font-family="monospace" font-size="19">ship_something_useful()</text>
+  <rect x="100" y="302" width="11" height="20" fill="#7a0f0f"/>
+</svg>

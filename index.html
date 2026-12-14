@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alani Nurudeen is a software engineering student building practical software with Python.">
+  <title>Nurex.dev | Alani Nurudeen</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="nurex-icon-maroon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="nurex-logo-maroon.svg" alt="Nurex.dev" height="32"></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"
+        onclick="const open = document.getElementById('navLinks').classList.toggle('open'); this.setAttribute('aria-expanded', open)">
+        ☰
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero container">
+      <img src="nrximage.jpg" alt="Alani Nurudeen" class="hero-photo">
+      <p class="role">Python Developer</p>
+      <h1>I build practical software with Python</h1>
+      <p>Backend APIs, automation and web apps.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">See my work</a>
+        <a href="contact.html" class="btn btn-secondary">Hire me</a>
+      </div>
+    </section>
+
+    <div class="tech-strip" aria-label="Technologies">
+      <div class="tech-track">
+        <span class="tech-item">Python</span><span class="tech-item">FastAPI</span>
+        <span class="tech-item">Django</span><span class="tech-item">PostgreSQL</span>
+        <span class="tech-item">HTML</span><span class="tech-item">CSS</span>
+        <span class="tech-item">Python</span><span class="tech-item">FastAPI</span>
+        <span class="tech-item">Django</span><span class="tech-item">PostgreSQL</span>
+        <span class="tech-item">HTML</span><span class="tech-item">CSS</span>
+      </div>
+    </div>
+
+    <section class="stats-section">
+      <div class="container stats">
+        <div class="stat"><h2>2+</h2><p>Years learning</p></div>
+        <div class="stat"><h2>10+</h2><p>Projects built</p></div>
+        <div class="stat"><h2>5+</h2><p>Technologies</p></div>
+      </div>
+    </section>
+
+    <section class="projects container" id="projects">
+      <h2 class="section-title">Things I have built</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="project-preview.svg" alt="Illustration of the Nurex portfolio website">
+          <div class="project-body">
+            <h3>Nurex Portfolio</h3>
+            <p>A personal portfolio built with HTML and CSS.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <a href="https://github.com/Nurex987" class="open-link">View projects ›</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="project-preview.svg" alt="Illustration of a software project">
+          <div class="project-body">
+            <h3>More projects coming soon</h3>
+            <p>I'm learning, experimenting and building practical software.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span></div>
+            <a href="contact.html" class="open-link">Get in touch ›</a>
+          </div>
+        </article>
+      </div>
+      <a href="https://github.com/Nurex987" class="all-projects">More on GitHub ›</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Nurex.dev</footer>
+</body>
+</html>

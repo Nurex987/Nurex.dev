@@ -1,0 +1,6 @@
+@import url("style.css");
+
+.Stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.Stats .stat { padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); }
+.projects { padding: 48px 0; }
+.project-card { margin-bottom: 16px; }
